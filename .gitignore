@@ -6,6 +6,7 @@ data*/
 *.zip
 docs/*
 !docs/make-ezcloud.md
+!docs/plan-vuot-incard.md
 .claude/
 .shots/
 *.rar
