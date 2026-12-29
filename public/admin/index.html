@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Quản trị tự check-in · Kỳ Đồng</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="login" class="login hidden">
+    <form class="card" id="loginForm">
+      <h1>🏨 Quản trị tự check-in</h1>
+      <label for="pw">Mật khẩu</label>
+      <input id="pw" type="password" autocomplete="current-password" required>
+      <div id="loginErr"></div>
+      <div style="height:1rem"></div>
+      <button class="btn block" type="submit">Đăng nhập</button>
+    </form>
+  </div>
+
+  <div id="shell" class="hidden">
+    <header class="bar">
+      <div class="brand">🏨 <span id="hotelName">Kỳ Đồng</span> · Tự check-in</div>
+      <nav id="tabs">
+        <button data-tab="today" class="on">Hôm nay</button>
+        <button data-tab="bookings">Đặt phòng</button>
+        <button data-tab="rooms">Phòng</button>
+        <button data-tab="qr">Mã QR</button>
+        <button data-tab="settings">Cài đặt</button>
+      </nav>
+      <button class="btn ghost small" id="logout">Đăng xuất</button>
+    </header>
+    <main id="view"></main>
+  </div>
+
+  <dialog id="modal"><div id="modalBody"></div></dialog>
+  <div id="toast" class="toast hidden"></div>
+  <div id="printArea"></div>
+  <script src="admin.js"></script>
+</body>
+</html>

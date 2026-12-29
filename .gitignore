@@ -1,0 +1,16 @@
+node_modules/
+data/
+data*/
+*.db*
+.env*
+*.zip
+docs/*
+!docs/make-ezcloud.md
+.claude/
+.shots/
+*.rar
+*.7z
+*.tar*
+*.gz
+uploads/
+admin-password.txt

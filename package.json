@@ -1,0 +1,19 @@
+{
+  "name": "kydong-self-checkin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hệ thống tự check-in bằng mã QR cho Khách sạn Kỳ Đồng",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}

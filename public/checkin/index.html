@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#8a5a2b">
+  <title>Tự check-in · Khách sạn Kỳ Đồng</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="checkin.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand" id="hotelName">Khách sạn Kỳ Đồng</div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="vi">VI</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+  <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+  <main id="app" aria-live="polite">
+    <div class="center" style="padding:3rem 0"><span class="spinner"></span></div>
+  </main>
+  <footer class="foot" id="foot"></footer>
+  <script src="app.js"></script>
+</body>
+</html>
